@@ -1,0 +1,17 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "vite",
+  "outputDirectory": "dist",
+  "env": [
+    {
+      "key": "VITE_APP_NAME",
+      "value": "Adilson LS Portfolio"
+    }
+  ],
+  "github": {
+    "enabled": true,
+    "silent": false
+  }
+}
