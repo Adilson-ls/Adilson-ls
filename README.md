@@ -32,6 +32,7 @@
 
 ## Projetos em destaque
 
+- **[it-support-toolkit](https://github.com/Adilson-ls/it-support-toolkit)** — scripts de diagnóstico, rede e inventário para Suporte N1/N2 em PowerShell, Python e Bash, só leitura, com runbooks de incidentes.
 - **[BibliotecarioAls](https://github.com/Adilson-ls/BibliotecarioAls)** — sistema com Docker Compose, NestJS/Next.js, PostgreSQL e autenticação SAML/SSO.
 - **[Bisao-Transportes](https://github.com/Adilson-ls/Bisao-Transportes)** — aplicação web para transporte, com deploy publicado.
 - **[AuroraToalhas](https://github.com/Adilson-ls/AuroraToalhas)** — controle de toalhas para condomínio, nascido de uma necessidade real da operação.
@@ -40,7 +41,6 @@
 
 ## Em construção
 
-- 🧰 **Toolkit de suporte** em PowerShell/Python/Bash: inventário, diagnóstico de rede e DNS, coleta de logs e relatórios.
 - 📊 **Laboratório de monitoramento** com Zabbix 7 + Grafana em Docker, com dashboards e alertas documentados.
 - 🎫 **Laboratório de helpdesk** com GLPI, SLA e runbooks de incidentes.
 - 💬 **Automação de helpdesk via WhatsApp** integrada a chamados e métricas de atendimento.
