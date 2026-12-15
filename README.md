@@ -1,18 +1,53 @@
+# Olá, eu sou o Adilson de Lima Santos 👋
 
-##  Olá eu sou _*Adilson-ls*_,Entusiasta de programação e tecnologia!
- 
-### Formação em Analise e Desenvolvimento de Sistemas!
+**Analista de Suporte de TI N1/N2 | Service Desk, redes, Windows e Linux/UNIX, virtualização**
+**Automação com Python, PowerShell e Bash | Formado em Análise e Desenvolvimento de Sistemas**
 
-[![ blog ](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adilson-ls/)
+📍 Camboriú/SC, Brasil · Aberto a oportunidades remotas e na região (Itajaí, Balneário Camboriú, Itapema e Penha) ou Curitiba
 
-<div align = "center">
-  <a href="https://github.com/Adilson-ls">
-  <img height = "180em" src = "https://github-readme-stats.vercel.app/api?username=Adilson-ls&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
-  <img height = "180em" src = "https://github-readme-stats.vercel.app/api/top-langs/?username=Adilson-ls&layout=compact&langs_count=6&theme=dracula" /> 
-</div>
+---
 
-##
- 
- ![ Animação da Cobra ](https://github.com/Adilson-ls/Adilson-ls/blob/output/Adilson-ls/cb.svg)
- 
- 
+## Sobre mim
+
+- 🛠️ Experiência prática em suporte de 1º e 2º nível: chamados, incidentes, diagnóstico e resolução com foco em causa raiz — **problema → diagnóstico → resolução → prevenção**.
+- 🏢 Atuei como único técnico de suporte de TI em um ambiente com cerca de **200 a 220 estações de trabalho**, com GLPI, Jira, servidores de arquivos Linux (Samba), Pi-hole e telefonia VoIP.
+- 🌐 Rotina com redes (TCP/IP, DNS, DHCP), Windows 10/11, Linux (Ubuntu/CentOS) e virtualização (VirtualBox, WSL 2, Docker).
+- 📈 Em evolução contínua para infraestrutura e automação: laboratórios com **Zabbix + Grafana**, **VoIP com Issabel/Asterisk** e automação de atendimento/helpdesk via WhatsApp.
+- 📚 Windows Server/Active Directory e Microsoft 365 fazem parte dos meus estudos e laboratórios atuais.
+- 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas pela Uniasselvi; Google IT Support (Coursera) e cursos de Linux, Git/GitHub, infraestrutura web e Scrum.
+
+## O que eu faço
+
+- Suporte a usuários e estações Windows/Linux
+- Triagem, priorização e resolução de chamados e incidentes (GLPI/Jira, boas práticas ITIL)
+- Diagnóstico de rede: conectividade, DNS, DHCP e serviços
+- Instalação, configuração e inventário de equipamentos e ativos de TI
+- Virtualização e laboratórios de infraestrutura
+- Scripts de automação e diagnóstico em Python, PowerShell e Bash
+- Monitoramento com Zabbix e Grafana
+
+## Stack e ferramentas
+
+`Windows 10/11` · `Linux (Ubuntu/CentOS)` · `Redes TCP/IP` · `DNS/DHCP` · `GLPI` · `Jira` · `ITIL` · `VirtualBox` · `WSL 2` · `Docker` · `Zabbix` · `Grafana` · `VoIP/Asterisk` · `Python` · `PowerShell` · `Bash` · `JavaScript/TypeScript` · `HTML/CSS` · `MySQL` · `PostgreSQL` · `Git/GitHub`
+
+## Projetos em destaque
+
+- **[BibliotecarioAls](https://github.com/Adilson-ls/BibliotecarioAls)** — sistema com Docker Compose, NestJS/Next.js, PostgreSQL e autenticação SAML/SSO.
+- **[Bisao-Transportes](https://github.com/Adilson-ls/Bisao-Transportes)** — aplicação web para transporte, com deploy publicado.
+- **[AuroraToalhas](https://github.com/Adilson-ls/AuroraToalhas)** — controle de toalhas para condomínio, nascido de uma necessidade real da operação.
+- **[FrotaCheck](https://github.com/Adilson-ls/FrotaCheck)** — controle e checagem de frota.
+- **[CondoToalhas](https://github.com/Adilson-ls/CondoToalhas)** — gestão de toalhas do condomínio.
+
+## Em construção
+
+- 🧰 **Toolkit de suporte** em PowerShell/Python/Bash: inventário, diagnóstico de rede e DNS, coleta de logs e relatórios.
+- 📊 **Laboratório de monitoramento** com Zabbix 7 + Grafana em Docker, com dashboards e alertas documentados.
+- 🎫 **Laboratório de helpdesk** com GLPI, SLA e runbooks de incidentes.
+- 💬 **Automação de helpdesk via WhatsApp** integrada a chamados e métricas de atendimento.
+
+## Vamos conversar?
+
+- 💼 LinkedIn: [linkedin.com/in/adilson-de-lima-santos-16867b144](https://www.linkedin.com/in/adilson-de-lima-santos-16867b144)
+- ▶️ YouTube: [TI na Prática — Adilson](https://www.youtube.com/@TinaPraticaAls) — suporte, redes e automação na prática
+
+> Busco retornar em tempo integral à área de TI como Suporte Técnico N1/N2, Service Desk ou Analista de Infraestrutura Júnior, unindo experiência de campo com automação.
