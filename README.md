@@ -3,7 +3,7 @@
 **Analista de Suporte de TI N1/N2 | Service Desk, redes, Windows e Linux/UNIX, virtualização**
 **Automação com Python, PowerShell e Bash | Formado em Análise e Desenvolvimento de Sistemas**
 
-📍 Camboriú/SC, Brasil · Aberto a oportunidades remotas e na região (Itajaí, Balneário Camboriú, Itapema e Penha) ou Curitiba
+📍 Camboriú/SC, Brasil · Aberto a oportunidades remotas e na região (Itajaí, Balneário Camboriú, Itapema) ou Curitiba disposto a me mudar!
 
 ---
 
