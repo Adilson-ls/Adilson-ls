@@ -47,7 +47,7 @@
 
 ## Vamos conversar?
 
-- 💼 LinkedIn: [linkedin.com/in/adilson-de-lima-santos-16867b144](https://www.linkedin.com/in/adilson-de-lima-santos-16867b144)
+- 💼 LinkedIn: [linkedin.com/in/adilson-de-lima-santos-16867b144](https://www.linkedin.com/in/adilsonls)
 - ▶️ YouTube: [TI na Prática — Adilson](https://www.youtube.com/@TinaPraticaAls) — suporte, redes e automação na prática
 
 > Busco retornar em tempo integral à área de TI como Suporte Técnico N1/N2, Service Desk ou Analista de Infraestrutura Júnior, unindo experiência de campo com automação.
