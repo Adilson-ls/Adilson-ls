@@ -33,6 +33,7 @@
 ## Projetos em destaque
 
 - **[it-support-toolkit](https://github.com/Adilson-ls/it-support-toolkit)** — scripts de diagnóstico, rede e inventário para Suporte N1/N2 em PowerShell, Python e Bash, só leitura, com runbooks de incidentes.
+- **[mini-wms-suporte](https://github.com/Adilson-ls/mini-wms-suporte)** — laboratório de WMS em Python + SQLite com recebimento, endereçamento, picking FEFO, expedição, inventário, integração ERP simulada, SQL de suporte e roteiro de incidentes.
 - **[BibliotecarioAls](https://github.com/Adilson-ls/BibliotecarioAls)** — sistema com Docker Compose, NestJS/Next.js, PostgreSQL e autenticação SAML/SSO.
 - **[Bisao-Transportes](https://github.com/Adilson-ls/Bisao-Transportes)** — aplicação web para transporte, com deploy publicado.
 - **[AuroraToalhas](https://github.com/Adilson-ls/AuroraToalhas)** — controle de toalhas para condomínio, nascido de uma necessidade real da operação.
